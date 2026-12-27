@@ -1,0 +1,37 @@
+const paths = {
+  bookmark:'<path d="M6 4h12v17l-6-4-6 4z"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+  grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+  list:'<path d="M9 6h12M9 12h12M9 18h12M3 6h1M3 12h1M3 18h1"/>',
+  check:'<path d="m5 12 4 4L19 6"/>',
+  bag:'<path d="M5 8h14l2 13H3zM9 8V6a3 3 0 0 1 6 0v2"/>',
+  euro:'<path d="M19 5a8 8 0 1 0 0 14M3 10h13M3 14h11"/>',
+  settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/><circle cx="12" cy="12" r="8"/>',
+  download:'<path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/>',
+  upload:'<path d="M12 16V4m-5 5 5-5 5 5M4 17v4h16v-4"/>',
+  link:'<path d="M10 13a4 4 0 0 0 6 0l4-4a4 4 0 0 0-6-6l-2 2m2 6a4 4 0 0 0-6 0l-4 4a4 4 0 0 0 6 6l2-2"/>',
+  external:'<path d="M13 5h6v6m0-6-9 9M12 5H5v14h14v-7"/>',
+  edit:'<path d="m15 4 5 5M4 20l5-1 12-12-5-5L4 14z"/>',
+  trash:'<path d="M3 6h18M9 6V3h6v3m4 0-1 15H6L5 6m5 4v7m4-7v7"/>',
+  x:'<path d="m6 6 12 12M18 6 6 18"/>',
+  chevron:'<path d="m6 9 6 6 6-6"/>',
+  refresh:'<path d="M20 6v5h-5M4 18v-5h5M5 9a7 7 0 0 1 12-4l3 6M4 13l3 6a7 7 0 0 0 12-4"/>',
+  circle:'<circle cx="12" cy="12" r="8"/>',
+  device:'<rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8m-4-4v4"/>',
+  watch:'<rect x="7" y="7" width="10" height="10" rx="3"/><path d="M9 7 10 2h4l1 5m-6 10 1 5h4l1-5m-3-7v3l2 1"/>',
+  home:'<path d="m3 11 9-8 9 8v10H3zM9 21v-7h6v7"/>',
+  sport:'<circle cx="12" cy="12" r="9"/><path d="M5 6c5 1 7 4 7 9m7-9c-5 1-7 4-7 9"/>',
+  travel:'<rect x="5" y="7" width="14" height="14" rx="2"/><path d="M9 7V3h6v4M9 11v6m6-6v6"/>',
+  shirt:'<path d="m8 4 4 2 4-2 6 5-4 4-2-2v10H8V11l-2 2-4-4z"/>',
+  box:'<path d="m3 7 9-4 9 4v10l-9 4-9-4zM3 7l9 5 9-5M12 12v9"/>',
+  github:'<path d="M9 19c-4 1-4-2-6-2m12 4v-3a4 4 0 0 0-1-3c3 0 6-2 6-6 0-2-1-3-2-4 0-1 0-2-1-3-2 0-3 1-4 1h-2c-1 0-2-1-4-1-1 1-1 2-1 3-1 1-2 2-2 4 0 4 3 6 6 6a4 4 0 0 0-1 3v3"/>',
+  more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
+  spark:'<path d="M12 2l2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5z"/>',
+  arrow:'<path d="M4 12h15m-6-6 6 6-6 6"/>',
+  filter:'<path d="M3 6h18M6 12h12m-8 6h4"/>',
+};
+export function icon(name, cls='') {
+  return `<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]||paths.box}</svg>`;
+}
+export const categoryIcon = cat => ({'Tecnologia':'device','Orologi':'watch','Casa':'home','Sport':'sport','Viaggi':'travel','Moda':'shirt'})[cat]||'box';
